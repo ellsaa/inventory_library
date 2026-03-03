@@ -1,0 +1,114 @@
+[
+    {
+        "id": 1772545072,
+        "judul": "The Little Prince",
+        "penulis": "Antoine de Saint-Exup\u00e9ry",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg",
+        "kategori": "Fiksi",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772545209,
+        "judul": "Winnie-the-Pooh",
+        "penulis": "A. A. Milne",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780525444442-L.jpg",
+        "kategori": "Fiksi",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1772545383,
+        "judul": "The Adventures of Tom Sawyer",
+        "penulis": "Mark Twain",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780486400778-L.jpg",
+        "kategori": "Nonfiksi",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1772545446,
+        "judul": "Alice's Adventures in Wonderland",
+        "penulis": "Lewis Carroll",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780141321073-L.jpg",
+        "kategori": "Fiksi",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772545541,
+        "judul": "The Lion, the Witch and the Wardrobe",
+        "penulis": "C. S. Lewis",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780064471046-L.jpg",
+        "kategori": "Fiksi",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772545590,
+        "judul": "Charlotte's Web",
+        "penulis": "E. B. White",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780064400558-L.jpg",
+        "kategori": "Fiksi",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1772545625,
+        "judul": "Robinson Crusoe",
+        "penulis": "Daniel Defoe",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780141439822-L.jpg",
+        "kategori": "Nonfiksi",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772545663,
+        "judul": "Treasure Island",
+        "penulis": "Robert Louis Stevenson",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780141321004-L.jpg",
+        "kategori": "Nonfiksi",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772545756,
+        "judul": "The Golden Compass",
+        "penulis": "Philip Pullman",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780440418320-L.jpg",
+        "kategori": "Nonfiksi",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772545985,
+        "judul": "Elemenentary Algebra",
+        "penulis": "Harold R. Jacobs",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780716710479-L.jpg",
+        "kategori": "Pelajaran",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1772546078,
+        "judul": "Campbell Biology",
+        "penulis": "Jane B. Reece",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780134093413-L.jpg",
+        "kategori": "Pelajaran",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1772546153,
+        "judul": "A History of the Modern World",
+        "penulis": "R. R. Palmer",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780072502800-L.jpg",
+        "kategori": "Pelajaran",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772546218,
+        "judul": "English Grammar in Use",
+        "penulis": "Raymond Murphy",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780521189064-L.jpg",
+        "kategori": "Pelajaran",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772546287,
+        "judul": "Introduction to Algorithms",
+        "penulis": "Thomas H. Cormen",
+        "foto": "https://covers.openlibrary.org/b/isbn/9780262033848-L.jpg",
+        "kategori": "Pelajaran",
+        "status": "Dipinjam"
+    }
+]
